@@ -64,7 +64,7 @@ jobs:
           & $msdeploy `
             -verb:sync `
             -source:package="CircleAppPackage/CircleApp.zip" `
-            -dest:'contentPath="Default Web Site\CircleApp",computerName="https://20.245.242.103:8172/msdeploy.axd?site=Default Web Site",username="testvm\deployuser",password="p@ssword@123",authType="Basic"' `
+            -dest:'contentPath="Default Web Site\CircleApp",computerName="https://52.225.18.246:8172/msdeploy.axd?site=Default Web Site",username="testvm\sam",password="p@ssword@123",authType="Basic"' `
             -allowUntrusted
 
 
@@ -96,7 +96,7 @@ jobs:
     #   run: |
     #     "C:\Program Files\IIS\Microsoft Web Deploy V3\msdeploy.exe" -verb:sync `
     #       -source:contentPath="$(Resolve-Path ./CircleAppPackage/CircleApp.zip)" `
-    #       -dest:contentPath="Default Web Site/CircleApp",computerName="https://20.245.242.103:8172/msdeploy.axd?site=Default Web Site",authType=NTLM -allowUntrusted
+    #       -dest:contentPath="Default Web Site/CircleApp",computerName="https://52.225.18.246:8172/msdeploy.axd?site=Default Web Site",authType=NTLM -allowUntrusted
 
 # msdeploy.exe -verb:sync `
 #   -source:contentPath="D:\CircleApp" `
